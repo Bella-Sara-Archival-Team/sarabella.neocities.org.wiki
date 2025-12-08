@@ -1,3 +1,5 @@
+If you are a developer, please check out the following page: [How You Can Help ‐ Devs](https://github.com/Bella-Sara-Archival-Team/sarabella.neocities.org/wiki/How-You-Can-Help-%E2%80%90-Devs)
+
 * If you have an old computer you may have played BeSa on, check your cache\! This can help us find old files from the original site that would otherwise have been lost. The easiest way to do this is probably to download and run the tool found here [https://flashpointarchive.org/datahub/Recovering\_Files\_from\_Browser\_Cache\#Flashpoint\_Cache\_Exporter](https://flashpointarchive.org/datahub/Recovering_Files_from_Browser_Cache#Flashpoint_Cache_Exporter) (Use an external device such as a USB drive to move the downloaded tool onto the old computer to avoid overwriting the cache with newer files). Please ask in the discord for help if you need it, and we will do our best to help\!
 
 * Similar to checking your cache, if you played any of the Bella Sara apps and still have access to them, please let us know in the discord\! Most of these have been completely lost since they were removed from the app store.
