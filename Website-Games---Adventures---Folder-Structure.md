@@ -365,7 +365,7 @@ Also note that capitilisation on file/folder names does not appear to have been 
 
 | |
 
-| |--*Templates*
+| |--Templates
 
 | | |--*UI.pbelevel*
 
