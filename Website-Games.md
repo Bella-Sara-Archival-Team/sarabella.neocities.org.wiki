@@ -2,6 +2,7 @@ Main Games:
 - [[My Cottage|Website Games - My Cottage]]
 - [[My Horse|Website Games - My Horse]]
 - [[Magical Horses|Website Games - Magical Horses]]
+- [[Adventures|Website Games - Adventures]]
 
 Other Games:
 - [[Art Studio|Website Games - Art Studio]]
