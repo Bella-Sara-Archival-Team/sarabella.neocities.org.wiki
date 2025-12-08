@@ -1,5 +1,5 @@
 * [[Home]]
 * [[How You Can Help]]
-* [[How YoU Can Help - Dev]]
+* [[How YoU Can Help - Devs]]
 * [[Non-Website Games]]
 * [[Website Games]]
