@@ -1,0 +1,13 @@
+* If you have an old computer you may have played BeSa on, check your cache\! This can help us find old files from the original site that would otherwise have been lost. The easiest way to do this is probably to download and run the tool found here [https://flashpointarchive.org/datahub/Recovering\_Files\_from\_Browser\_Cache\#Flashpoint\_Cache\_Exporter](https://flashpointarchive.org/datahub/Recovering_Files_from_Browser_Cache#Flashpoint_Cache_Exporter) (Use an external device such as a USB drive to move the downloaded tool onto the old computer to avoid overwriting the cache with newer files). Please ask in the discord for help if you need it, and we will do our best to help\!
+
+* Similar to checking your cache, if you played any of the Bella Sara apps and still have access to them, please let us know in the discord\! Most of these have been completely lost since they were removed from the app store.
+
+* Hunt down old videos and screenshots (feel free to check in this document for what's already been found)
+
+* Recreating assets (visuals or sounds) from old videos and screenshots that have been found (e.g. recreating stable sprites \- [Bella Sara Stable Sprites](https://drive.google.com/drive/folders/1NsMLjwWPHCCGzA_ri2bEduBN2X7ItW1D?usp=sharing) or other elements from games)
+
+* Recreating old games with new code (you can see a lot of what has been recreated/restored here [https://github.com/x0xll/sarabella.neocities.org](https://github.com/x0xll/sarabella.neocities.org))
+
+* Dig through the archived flash games to see how they work, pull out assets or improve/fix them (also on the github here [https://github.com/x0xll/sarabella.neocities.org](https://github.com/x0xll/sarabella.neocities.org))
+
+* Provide translations for the different games so we can hopefully get some of the games working in multiple languages (info for this can be found here \- [Bella Sara Neocities Localization Template](https://docs.google.com/document/d/1fF4TvoRJO6WWmuPYjwEzng6Fsna40w8hewiS_vKdh5k/edit?tab=t.lhdd9ny9hj81))
