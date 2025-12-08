@@ -8,6 +8,6 @@
 
 * Recreating old games with new code (you can see a lot of what has been recreated/restored here [https://github.com/x0xll/sarabella.neocities.org](https://github.com/x0xll/sarabella.neocities.org))
 
-* Dig through the archived flash games to see how they work, pull out assets or improve/fix them (also on the github here [https://github.com/x0xll/sarabella.neocities.org](https://github.com/x0xll/sarabella.neocities.org))
+* Dig through the archived flash games to see how they work, pull out assets or improve/fix them (also on the github here [https://github.com/x0xll/sarabella.neocities.org](https://github.com/x0xll/sarabella.neocities.org)). To open the flash files and see the contents, we usually use [JPEXS](https://github.com/jindrapetrik/jpexs-decompiler)
 
 * Provide translations for the different games so we can hopefully get some of the games working in multiple languages (info for this can be found here \- [Bella Sara Neocities Localization Template](https://docs.google.com/document/d/1fF4TvoRJO6WWmuPYjwEzng6Fsna40w8hewiS_vKdh5k/edit?tab=t.lhdd9ny9hj81))
