@@ -2,10 +2,11 @@
 As devs, there are three main things that you can do to help:
 * Improve the website itself
 * Fix the .swf files we have to make them work correctly
-* Recreate some of the games using Phaser
+* Recreating lost or badly broken games using Phaser
 
 ## Improving the website itself
-The website itself is setup with standard HTML, CSS and Javascript. It uses the localstorage to handle a fake user system with saved data like highscores, language, etc.). 
+The website itself is setup with standard HTML, CSS and Javascript. It uses the localstorage to handle a fake user system with saved data (like highscores, language, etc.). 
+
 While there isn't any particular improvement in the work for the website right now, you are totally free to update any of the existing systems, or add new ones and do a PR with those.
 
 ## Fixing .swf files
@@ -14,7 +15,7 @@ Another reason for updating .swf files is to link them to the website's localisa
 
 To open and update all those .swf files, we usually use [JPEXS](https://github.com/jindrapetrik/jpexs-decompiler). 
 
-Please remember to create or update the "changelog.txt" file for each of the flash game if you do modifications on one, as git doesn't register them in a way allowing us to easily see or revert them if needed. Any PR without the changelog updated when it comes to a .swf file won't be able to be accepted. 
+Please remember to create or update the "changelog.txt" file for each of the flash game if you do modifications on one, as git doesn't register them in a way that allows us to easily see or revert them if needed. Any PR without the changelog updated when it comes to a .swf file won't be able to be accepted. 
 
 If you have any doubts, you can check the existing flash games fixed here: https://github.com/Bella-Sara-Archival-Team/sarabella.neocities.org/tree/main/public/flash
 
@@ -26,7 +27,7 @@ You can find Phaser's documentation here: https://docs.phaser.io/phaser/getting-
 
 If you have any doubts on how to implement it, please check the existing Phaser recreated games available on the website : https://github.com/Bella-Sara-Archival-Team/sarabella.neocities.org/tree/main/public/phasergames
 
-Depending on the games, we may or may not have the .swf files. If we do have them though, it means you can export sprites and audios from the flash files themselves, using [JPEXS](https://github.com/jindrapetrik/jpexs-decompiler).
+Depending on the games, we may or may not have the .swf files. If we do have them though, it means you can export sprites and audio from the flash files themselves, using [JPEXS](https://github.com/jindrapetrik/jpexs-decompiler).
 
 # How is the project organized
 ## The Folder structure
@@ -41,10 +42,10 @@ The general folder structure of the website is as such:
 * other files : Handles common aspects of the website, like for example the user system, the save system, localisation system, play page or styling
 
 ## The branch structure
-The public branch is the "main" one. We have a "develop" branch which contains the next update that will be pushed to "main". As such, please create PR going to "develop" and not "main" to prevent any accident.
+The public branch is the "main" branch, and we also have a "develop" branch which contains the next update that will be pushed to "main". Both of these branches should be kept in a working state, and any work in progress code/features should be kept in a feature branch until it is ready to go on the public state. Pushing to the "main" branch will update the website automatically via GitHub actions, so please create PRs going to "develop" and not "main" to prevent any accidents.
 
-For the other branches, the format is the following : "KAN-XXX-name" where "XXX" is the ticket number in the Jira related project, and "name" is an explicit name of what the branch is about. To have access to the Jira, please contact either @gridloch01 or @singala on Discord with your email address to get added. 
+For the other "feature" branches, the name format is the following: "KAN-XXX-name" where "XXX" is the ticket number in the Jira related project, and "name" is an explicit name of what the branch is about. To have access to the Jira, please contact either @gridloch01 or @singala on Discord with your email address to get added. 
 If you do a PR on a branch from a fork without having access to the Jira, do not worry about the "KAN-XXX" part but please try to keep an explicit name for your branch to make the review easier.
 
 # How to be part of the Bella Sara Archival Team ?
-If you are a developer willing to help us, no matter your experience or level, you are more than welcome! Please contact either @gridloch01 or @singala on Discord to get added to the Discord development group and the github organisation.
+If you are a developer willing to help us, no matter your experience or level, you are more than welcome! Please contact either @gridloch01 or @singala on Discord to get added to the Discord development group and the github organisation. We are also more than happy to help if you are a beginner at coding and need a bit of help learning to code.
