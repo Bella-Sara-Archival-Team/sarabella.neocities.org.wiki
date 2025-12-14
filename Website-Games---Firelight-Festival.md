@@ -1,14 +1,21 @@
-Wiki Page: [Firelight Festival \- Bella Sara Wiki](https://bellasara.wiki.gg/wiki/Firelight_Festival)
+**You Are Here:** [[Website|Website]] - [[ Firelight Festival|Website Games - Firelight Festival]]
 
-Wayback Machine: None
+---
 
-Restored Version: [https://sarabella.neocities.org/flash/fireworks/fireworks](https://sarabella.neocities.org/flash/fireworks/fireworks)
+**Restored Version:** [https://sarabella.neocities.org/flash/fireworks/fireworks](https://sarabella.neocities.org/flash/fireworks/fireworks)
 
-Restoration Status: Restored. The original files for the start game and end show were found in two separate caches. Both have been linked together to display the show after playing
+**Restoration Status:** Restored. The original files for the start game and end show were found in two separate caches. Both have been linked together to display the show after playing
 
-Other References:
 
-* Gameplay:
+## References
+
+* **Wiki Page:** [Firelight Festival - Bella Sara Wiki](https://bellasara.wiki.gg/wiki/Firelight_Festival)
+
+* **Wayback Machine:** None
+
+* **Cache Archive Folder:** [Firelight Festival](https://github.com/Bella-Sara-Archival-Team/bellasaraarchives/tree/main/archive%20dump/0.%20From%20caches/Fireworks)
+
+* **Other References:**
 
 	* [https://www.youtube.com/watch?v=GpoN95gCkmU](https://www.youtube.com/watch?v=GpoN95gCkmU) (poor quality)
 	
@@ -33,13 +40,3 @@ Other References:
 	* [https://www.tumblr.com/bella--sara/186730608562/one-website-ive-actually-missed-and-i-havent](https://www.tumblr.com/bella--sara/186730608562/one-website-ive-actually-missed-and-i-havent)
 	
 	* [Bella Sara website (flash)](https://youtu.be/AxDy0YClwu0?si=PovH3dqnuAiqmn9i&t=3198)
-
-* Coding ideas:
-
-	* [https://codepen.io/whqet/pen/abooRX](https://codepen.io/whqet/pen/abooRX)
-	
-	* [http://creativejs.com/tutorials/creating-fireworks/index.html](http://creativejs.com/tutorials/creating-fireworks/index.html)
-	
-	* [https://particles.js.org/](https://particles.js.org/)
-	
-	* [https://labs.phaser.io/view.html?src=src/game%20objects\\particle%20emitter\\explode%20emitter.js](https://labs.phaser.io/view.html?src=src/game%20objects\\particle%20emitter\\explode%20emitter.js)
