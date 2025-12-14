@@ -1,3 +1,7 @@
+**You Are Here:** [[Website Games|Website Games]] - [[My Cottage|Website Games - My Cottage]]
+
+---
+
 
 **Restored Version:** [Neocities - My Cottage](https://sarabella.neocities.org/flash/cottage/cottage) (Partially working)
 
