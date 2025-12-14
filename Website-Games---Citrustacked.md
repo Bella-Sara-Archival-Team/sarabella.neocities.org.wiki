@@ -17,6 +17,8 @@
 
 * **Wayback Machine:** None
 
+* **Cache Archive Folder:** [Citrustacked](https://github.com/Bella-Sara-Archival-Team/bellasaraarchives/tree/main/archive%20dump/0.%20From%20caches/Citrustacked)
+
 * **Other References:**
 
     * [Bella Sara...? How Did This Disaster Happen](https://youtu.be/j8liTODSD_k?t=3325)
