@@ -56,5 +56,4 @@ public
 ### Branch Structure
 The public branch is the "main" branch, and we also have a "develop" branch which contains the next update that will be pushed to "main". Both of these branches should be kept in a working state, and any work in progress code/features should be kept in a feature branch until it is ready to go on the public state. Pushing to the "main" branch will update the website automatically via GitHub actions, so please create PRs going to "develop" and not "main" to prevent any accidents.
 
-For the other "feature" branches, the name format is the following: "KAN-XXX-name" where "XXX" is the ticket number in the [Github related project](https://github.com/orgs/Bella-Sara-Archival-Team/projects), and "name" is an explicit name of what the branch is about. To have access to the Jira, please contact either @gridloch01 or @singala on Discord with your email address to get added. 
-If you do a PR on a branch from a fork without having access to the Jira, do not worry about the "KAN-XXX" part but please try to keep an explicit name for your branch to make the review easier.
+For the other "feature" branches, the name format is the following: "KAN-XXX-name" where "XXX" is the ticket number in the [Github related project](https://github.com/orgs/Bella-Sara-Archival-Team/projects), and "name" is an explicit name of what the branch is about.
