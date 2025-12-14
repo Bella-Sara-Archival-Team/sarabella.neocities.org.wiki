@@ -1,5 +1,5 @@
 
-**Restored Version:** [Neocities - My Cottage](https://sarabella.neocities.org/flash/cottage/cottage)
+**Restored Version:** [Neocities - My Cottage](https://sarabella.neocities.org/flash/cottage/cottage) (Partially working)
 
 **Restoration Status:** The cottage itself is available, as well as some rooms (either from caches or recreated). As of now, moving around the cottage works, but using the things to decorate isn’t yet possible.
 
@@ -9,6 +9,8 @@
 * **Wiki Page:** [My Cottage \- Bella Sara Wiki](https://bellasara.wiki.gg/wiki/My_Cottage)
 
 * **Wayback Machine:** None
+
+* **Cache Archive Folder:** [My Cottage](https://github.com/Bella-Sara-Archival-Team/bellasaraarchives/tree/main/archive%20dump/0.%20From%20caches/Cottage)
 
 * **Other References:**
 
