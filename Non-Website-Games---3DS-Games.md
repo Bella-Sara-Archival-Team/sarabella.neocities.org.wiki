@@ -1,4 +1,14 @@
-  ## Playing on PC
+**You Are Here:** [[Non-Website Games|Non-Website Games]] - [[3DS Games|Non Website Games   3DS Games]]
+
+---
+
+**Wiki Pages:**
+
+* [Bella Sara: The Magical Horse Adventures](https://bellasara.wiki.gg/wiki/Bella_Sara:_The_Magical_Horse_Adventures)
+
+* [Bella Sara 2: The Magic of Drasilmare](https://bellasara.wiki.gg/wiki/Bella_Sara_2:_The_Magic_of_Drasilmare)
+
+## Playing on PC
 
 1. Download the zipped file
 
