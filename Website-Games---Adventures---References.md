@@ -2,11 +2,17 @@
 
 ---
 
-## Original Files and Notes
+## Main References and Notes
+
+* **Wiki Page:** [Bella Sara Adventures](https://bellasara.wiki.gg/wiki/Bella_Sara_Adventures)
+
+* **Wayback Machine:** None
 
 * **Cache Archive Folder:** [Adventures](https://github.com/Bella-Sara-Archival-Team/bellasaraarchives/tree/main/archive%20dump/0.%20From%20caches/Adventures)
 
-* [[Folder Structure|Website Games - Adventures - Folder Structure]]
+* **Notes:**
+
+    * [[Folder Structure|Website Games - Adventures - Folder Structure]]
 
 
 ## Official Info Pages
