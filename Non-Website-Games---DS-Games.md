@@ -1,7 +1,7 @@
 
-Wiki page: [Bella Sara DS](https://bellasara.wiki.gg/wiki/Bella_Sara_DS)
+**Wiki page:** [Bella Sara DS](https://bellasara.wiki.gg/wiki/Bella_Sara_DS)
 
-Other References: [https://web.archive.org/web/20090410083737/http://www.codemasters.com/games/index.php?gameid=2774](https://web.archive.org/web/20090410083737/http://www.codemasters.com/games/index.php?gameid=2774)
+**Other References:** [https://web.archive.org/web/20090410083737/http://www.codemasters.com/games/index.php?gameid=2774](https://web.archive.org/web/20090410083737/http://www.codemasters.com/games/index.php?gameid=2774)
 
 ## Playing on PC
 
