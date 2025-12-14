@@ -39,7 +39,6 @@
 ## Activities
 - [[Activities|Website Activities]]
 - [[Card Games|Website Activities - Card Games]]
-- [[Card Games|Website Activities - Card Games]]
 - [[Checklists|Website Activities - Checklists]]
 - [[Colouring Pages|Website Activities - Colouring Pages]]
 - [[Jigsaw Puzzles|Website Activities - Jigsaw Puzzles]]
