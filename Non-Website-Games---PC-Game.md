@@ -6,7 +6,7 @@
 
   
 
-## Instructions
+## Playing on PC (with no disk drive)
 
 1. Download the zipped file from [Bella Sara Game Files](https://drive.google.com/drive/folders/1Vq1Mpld0A4NNqRQQ-1Bw4kUVirEBDsL7) and unzip it (backup link is here [nintendo/PC games](https://drive.google.com/drive/folders/1rjKMwIEoacCt59wlRXGgpkNE0Se8Jaai?usp=drive_link))
 
@@ -18,7 +18,7 @@
 
   
 
-## Steam Deck version (described by Otaku)
+## Playing on the Steam Deck (described by Otaku)
 
 1. Install the game via Lutris. You can just choose `Add Game` and `Install a game with a Windows Executable` and from there the game will install.
 
