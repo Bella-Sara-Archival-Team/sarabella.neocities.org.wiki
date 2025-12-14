@@ -1,12 +1,12 @@
-Wiki page: [Bella Sara PC](https://bellasara.wiki.gg/wiki/Bella_Sara_PC)
+**Wiki page:** [Bella Sara PC](https://bellasara.wiki.gg/wiki/Bella_Sara_PC)
 
-Other References:
+**Other References:**
 
 * [https://web.archive.org/web/20090413011444/http://www.codemasters.com/games/index.php?gameid=2773](https://web.archive.org/web/20090413011444/http://www.codemasters.com/games/index.php?gameid=2773)
 
   
 
-Instructions:
+## Instructions
 
 1. Download the zipped file from [Bella Sara Game Files](https://drive.google.com/drive/folders/1Vq1Mpld0A4NNqRQQ-1Bw4kUVirEBDsL7) and unzip it (backup link is here [nintendo/PC games](https://drive.google.com/drive/folders/1rjKMwIEoacCt59wlRXGgpkNE0Se8Jaai?usp=drive_link))
 
@@ -18,7 +18,7 @@ Instructions:
 
   
 
-Steam Deck version (described by Otaku):
+## Steam Deck version (described by Otaku)
 
 1. Install the game via Lutris. You can just choose \[Add Game\] and \[Install a game with a Windows Executable\] and from there the game will install.
 
@@ -34,7 +34,7 @@ Steam Deck version (described by Otaku):
 
   
 
-Modding the game:
+## Modding the game
 
 * Discussion about modding the game can be found in the \#modding channel on the North of North server\!
 * [https://github.com/Gridloch/BeSaPCMod](https://github.com/Gridloch/BeSaPCMod) can add autumn journey cards, and/or change the horse textures into different horses
