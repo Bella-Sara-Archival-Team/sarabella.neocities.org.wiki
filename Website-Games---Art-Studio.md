@@ -12,6 +12,8 @@
 
 * **Wayback Machine:** [https://web.archive.org/web/20090605221246/http://www.bellasara.com/artstudio.aspx](https://web.archive.org/web/20090605221246/http://www.bellasara.com/artstudio.aspx)
 
+* **Cache Archive Folder:** [Art Studio](https://github.com/Bella-Sara-Archival-Team/bellasaraarchives/tree/main/archive%20dump/0.%20From%20caches/Art%20Studio)
+
 * **Other References:**
 
   * [Mon jeu d'enfance : Retour sur Bella Sara ♥](https://youtu.be/fIqV6XWNHac?t=409)
