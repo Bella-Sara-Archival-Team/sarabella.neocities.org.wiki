@@ -1,7 +1,7 @@
 
 **Restored Version:** [Neocities - Stables](https://sarabella.neocities.org/phasergames/stablesrecreation/)
 
-**Restoration Status:** The base game has been recreated thanks to cached files and other screenshots/videos, but there are still a few things that need to be added:
+**Restoration Status:** The base game has been recreated thanks to cached files and other screenshots/videos, but there are still a few things that need to be added
 
 * More horse sprites still need to be recreated. For more info and references, see: [Bella Sara](https://drive.google.com/drive/folders/1NsMLjwWPHCCGzA_ri2bEduBN2X7ItW1D)
 
@@ -19,7 +19,7 @@
 
 * **Other References:**
 
-   * Most are listed here: [Bella Sara horse list](https://drive.google.com/drive/folders/1NsMLjwWPHCCGzA_ri2bEduBN2X7ItW1D). References for individual horses should be listed here if possible, rather than in the list below
+   * Individual horses are listed here: [Bella Sara horse list](https://drive.google.com/drive/folders/1NsMLjwWPHCCGzA_ri2bEduBN2X7ItW1D). References for individual horses should be listed here if possible, rather than in the list below
 
    * [WELCOME TO BELLE SARA](https://youtu.be/sfnP1mPwniM?t=401) (Peter, Treasure and Hummingbird)
 
