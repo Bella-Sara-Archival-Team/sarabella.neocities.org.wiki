@@ -1,4 +1,8 @@
 
+**You Are Here:** [[Website Games|Website Games]] - [[Magical Horses|Website Games - Magical Horses]]
+
+---
+
 **Restored Version:** [Neocities - Stables](https://sarabella.neocities.org/phasergames/stablesrecreation/)
 
 **Restoration Status:** The base game has been recreated thanks to cached files and other screenshots/videos, but there are still a few things that need to be added
