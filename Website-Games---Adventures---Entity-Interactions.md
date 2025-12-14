@@ -2,7 +2,7 @@
 
 ---
 
-## References:
+## References
 
 * [Official Info Pages - Actions](https://web.archive.org/web/20100402160431/http://bellasara.com/bsa-help-gameui-actions.aspx)
 
