@@ -1,4 +1,4 @@
-**Game:** [[Website|Website]] - [[Adventures|Website Games - Adventures]]
+**You Are Here:** [[Website|Website]] - [[Adventures|Website Games - Adventures]] - [[Adventures References|Website Games - Adventures - References]] - [[Folder Structure|Website Games - Adventures - Folder Structure]]
 
 ---
 
@@ -322,6 +322,16 @@ Also note that capitilisation on file/folder names does not appear to have been 
 | | |--freeplay_v2.xml (fr): The main 'free' adventures that did not require codes to be unlocked.
 
 | | |--gp1.01.xml (fr)
+
+| | |--_gp1.02.xml_
+
+| | |--_gp1.03.xml_
+
+| | |--_gp1.04.xml_
+
+| | |--_gp1.05.xml_
+
+| | |--_gp1.06.xml_
 
 | | |--gp1.07.xml (fr)
 
