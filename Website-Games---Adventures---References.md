@@ -1,10 +1,12 @@
-**Game:** [[Website Games|Website Games]] - [[Adventures|Website Games - Adventures]]
+**You Are Here:** [[Website Games|Website Games]] - [[Adventures|Website Games - Adventures]] - [[Adventures References|Website Games - Adventures - References]]
 
 ---
 
-## Original Files
+## Original Files and Notes
 
-* **Game:** [[Folder Structure|Website Games - Adventures - Folder Structure]]
+* **Cache Archive Folder:** [Adventures](https://github.com/Bella-Sara-Archival-Team/bellasaraarchives/tree/main/archive%20dump/0.%20From%20caches/Adventures)
+
+* [[Folder Structure|Website Games - Adventures - Folder Structure]]
 
 
 ## Official Info Pages
