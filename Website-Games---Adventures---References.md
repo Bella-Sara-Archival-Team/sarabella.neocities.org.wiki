@@ -14,6 +14,8 @@
 
     * [[Folder Structure|Website Games - Adventures - Folder Structure]]
 
+    * [[Entity Interactions|Website Games - Adventures - Entity Interactions]]
+
 
 ## Official Info Pages
 
