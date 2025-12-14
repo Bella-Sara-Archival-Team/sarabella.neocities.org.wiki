@@ -105,7 +105,7 @@ Also note that capitilisation on file/folder names does not appear to have been 
 
 | | | |--castletown.swf
 
-| | | |--_cottageobjects1.swf_
+| | | |--cottageobjects1.swf
 
 | | | |--cottagerooms.swf
 
