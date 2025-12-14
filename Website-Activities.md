@@ -1,4 +1,4 @@
-**You Are Here:** [[Website|Website]] - [[Activities|Website ‐ Activities]]
+**You Are Here:** [[Website|Website]] - [[Activities|Website Activities]]
 
 ---
 
