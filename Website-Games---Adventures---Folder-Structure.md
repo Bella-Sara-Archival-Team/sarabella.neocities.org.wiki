@@ -1,8 +1,8 @@
-**Game:** [[Website Games|Website Games]] - [[Adventures|Website Games - Adventures]]
+**Game:** [[Website|Website]] - [[Adventures|Website Games - Adventures]]
 
 ---
 
-Below is a reconstruction of the folder structure for the original adventures game. Missing files are marked with italics, and localised files are marked with the languages for which we have the original file, though do note that additional files probably do exist, we just do not have enough reference for them to add them to the list. All the files that we have so far have been found via cache dumping, so that is likely to be our best bet for finding more of the missing files.
+Below is a reconstruction of the folder structure for the original adventures game. Missing files are marked with italics, and localised files are marked with the languages for which we have the original file, though do note that additional files probably do exist, we just do not have enough reference for them to add them to the list. All the files that we have so far have been found via cache dumping, so that is likely to be our best bet for finding more of the missing files. The files from the cache can be found [here](https://github.com/Bella-Sara-Archival-Team/bellasaraarchives/tree/main/archive%20dump/0.%20From%20caches/Adventures)
 
 As a note for the file types:
 - swf files were used to store the assets for the game (images and animations)
@@ -321,7 +321,9 @@ Also note that capitilisation on file/folder names does not appear to have been 
 
 | | |--freeplay_v2.xml (fr): The main 'free' adventures that did not require codes to be unlocked.
 
-| | |--gp.xml (fr)
+| | |--gp1.01.xml (fr)
+
+| | |--gp1.07.xml (fr)
 
 | | |--tutorials.xml (fr)
 
