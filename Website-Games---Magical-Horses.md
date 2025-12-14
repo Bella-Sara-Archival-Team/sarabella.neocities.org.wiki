@@ -1,5 +1,5 @@
 
-**You Are Here:** [[Website Games|Website Games]] - [[Magical Horses|Website Games - Magical Horses]]
+**You Are Here:** [[Website|Website]] - [[Magical Horses|Website Games - Magical Horses]]
 
 ---
 
