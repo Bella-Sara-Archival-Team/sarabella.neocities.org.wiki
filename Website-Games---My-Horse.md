@@ -1,3 +1,7 @@
+**You Are Here:** [[Website Games|Website Games]] - [[My Horse|Website Games - My Horse]]
+
+---
+
 **Restored Version:** [Neocities - Foal](https://sarabella.neocities.org/flash/foal/) (Sprite only)
 
 **Restoration Status:** Partially started. Some files of the foal sprite were found in a cache and are on the site as-is. Some new files of the UI, stable and of the foal were found in another cache, so restoration/recreation may be possible.
