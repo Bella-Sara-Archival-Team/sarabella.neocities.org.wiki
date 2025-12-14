@@ -4,7 +4,7 @@
 
     * Similar to checking your cache, if you played any of the Bella Sara apps and still have access to them, please let us know in the discord\! Most of these have been completely lost since they were removed from the app store.
 
-    * Hunt down old videos and screenshots (feel free to check in [[Non-Website Games]], [[Website Games]] and the [Archival Notes](https://docs.google.com/document/d/1DBfcP9EkCo5xfitKNe5eN3yD4qw-AlGIIEu3l_4htho/edit?tab=t.0) document to see what's already been found)
+    * Hunt down old videos and screenshots (feel free to check in [[Website]], [[Non-Website Games]] and the [Archival Notes](https://docs.google.com/document/d/1DBfcP9EkCo5xfitKNe5eN3yD4qw-AlGIIEu3l_4htho/edit?tab=t.0) document to see what's already been found)
 
 * **Code:**
 
