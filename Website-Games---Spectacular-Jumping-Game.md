@@ -4,9 +4,9 @@
 
 **Restored Version:**
 
-* [Jumping Game (recreated)](https://sarabella.neocities.org/phasergames/jumpinggame/)
+* [Neocities - Jumping Game (recreated)](https://sarabella.neocities.org/phasergames/jumpinggame/)
 
-* [Jumping Game (original)](https://sarabella.neocities.org/flash/jumpinggame/jumpinggame)
+* [Neocities - Jumping Game (original)](https://sarabella.neocities.org/flash/jumpinggame/jumpinggame)
 
 **Restoration Status:** Partially restored. Levels 1 and 2 have been restored. Level 3 is being worked on. An swf of the original game was found in a cache, but seems to be quite laggy.
 
