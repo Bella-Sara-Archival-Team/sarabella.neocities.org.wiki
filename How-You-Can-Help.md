@@ -8,9 +8,9 @@
 
 * **Code:**
 
-    * Recreating old games with new code (you can see a lot of what has been recreated/restored here [https://github.com/x0xll/sarabella.neocities.org](https://github.com/x0xll/sarabella.neocities.org))
+    * Recreating old games with new code (you can see a lot of what has been recreated/restored in this repo under [public/phasergames](https://github.com/Bella-Sara-Archival-Team/sarabella.neocities.org/tree/main/public/phasergames))
 
-    * Dig through the archived flash games to see how they work, pull out assets or improve/fix them (also on the github here [https://github.com/x0xll/sarabella.neocities.org](https://github.com/x0xll/sarabella.neocities.org)). To open the flash files and see the contents, we usually use [JPEXS](https://github.com/jindrapetrik/jpexs-decompiler)
+    * Dig through the archived flash games to see how they work, pull out assets or improve/fix them (also on this github repo under [public/flash](https://github.com/Bella-Sara-Archival-Team/sarabella.neocities.org/tree/main/public/flash)). To open the flash files and see the contents, we usually use [JPEXS](https://github.com/jindrapetrik/jpexs-decompiler)
 
     * More details can be seen here: [How You Can Help ‐ Devs](https://github.com/Bella-Sara-Archival-Team/sarabella.neocities.org/wiki/How-You-Can-Help-%E2%80%90-Devs)
 
