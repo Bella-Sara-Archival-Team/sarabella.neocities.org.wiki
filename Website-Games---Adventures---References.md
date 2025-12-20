@@ -16,8 +16,6 @@
 
     * [[Entity Interactions|Website Games - Adventures - Entity Interactions]]
 
-    * [[Quest Data|Website Games - Adventures - Quest Data]]
-
 
 ## Official Info Pages
 
@@ -95,3 +93,5 @@
 * [Giochi Brutti - EP26 Bella Sara](https://youtu.be/Flo4ByGreoc?si=nNrlagfE1-SDCbwS&t=643) in Italian
 
 * [https://web.archive.org/web/20160409023755/http://bellasara-fan.fr/wiki/les-quetes-bella-sara-aventure](https://web.archive.org/web/20160409023755/http://bellasara-fan.fr/wiki/les-quetes-bella-sara-aventure) French guide to some of the Adventures
+
+* https://bswonderland.forumactif.com/f26-bellasara-com-bella-sara-le-jeu-guides-tutoriels-et-aide-au-jeu A French forum with a few mentions of the adventures
