@@ -1,5 +1,5 @@
 ## Want to Join the Archival Team ?
-If you are a developer willing to help us, no matter your experience or level, you are more than welcome! Please contact either @gridloch01 or @singala on Discord if you want to get added to the Discord development group and/or the github organisation. We are also more than happy to help if you are a beginner at coding and need a bit of help learning to code.
+If you are a developer willing to help us, no matter your experience or level, you are more than welcome! Please contact either @gridloch01 or @singala on Discord if you want to get added to the developer group on Discord and/or the github organisation. We are also more than happy to help if you are a beginner at coding and need a bit of help learning to code.
 
 
 ## How to Help
