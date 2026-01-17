@@ -17,4 +17,6 @@
 
 * **Wayback Machine:** None
 
-* **Other References:** [Spelmagazijn - Verslag - Bella Sara 17-09-2007](https://web.archive.org/web/20230928203410/http://www.spelmagazijn.nl/nl/versl222.html)
+* **Other References:** 
+[Spelmagazijn - Verslag - Bella Sara 17-09-2007](https://web.archive.org/web/20230928203410/http://www.spelmagazijn.nl/nl/versl222.html)
+[bswonderland - Bello's Quiz Guide - 22-05-2010](https://web.archive.org/web/20100526000028/http://bswonderland.forumactif.com/bellasaracom-bella-sara-le-jeu-guides-tutoriels-et-aide-au-jeu-f26/guide-arbre-du-monde-le-quiz-de-bello-t228.htm)
