@@ -16,3 +16,5 @@
 **Wiki Page:** [Yin and Yang Memory Game \- Bella Sara Wiki](https://bellasara.wiki.gg/wiki/Yin_and_Yang%27s_Memory_Game)
 
 **Wayback Machine:** None
+
+**Blog Page showing the intro visuals + explaining the rules:** https://web.archive.org/web/20100528004319/http://bswonderland.forumactif.com:80/bella-sara-le-jeu-bellasaracom-f26/guide-arbre-du-monde-jeu-de-yin-et-yang-t230.htm
