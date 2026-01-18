@@ -13,5 +13,5 @@
 * **Wayback Machine:** https://web.archive.org/web/20070312120851/http://www.bellasara.com/coloring.html (only Fiona’s page works)
 
     <img src="https://github.com/user-attachments/assets/a30dbd97-d187-49a5-b01c-49b924b54a9c" alt="Bella" height="300">
-    <img src="https://github.com/user-attachments/assets/f30ce411-2965-4383-8ea0-1ffd2b9faa03" alt="Jewel" height="300">
+    <img src="https://github.com/user-attachments/assets/02ab2251-454d-4e85-a62a-0bb0889c0050" alt="Jewel" height="300">
     <img src="https://github.com/user-attachments/assets/08aa0eb3-1b2e-437e-aad7-46192f759432" alt="Thunder" height="300">
