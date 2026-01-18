@@ -39,3 +39,4 @@
     * [Bella Sara and other online games](https://youtu.be/fXz9djzz1po?feature=shared&t=1) (includes foal creation)
 
     * [https://rutube.ru/video/477685dda753b2176cea39f671ff9118/?t=137\&r=plemwd](https://rutube.ru/video/477685dda753b2176cea39f671ff9118/?t=137&r=plemwd)
+    * [Foal creation, French translations](https://web.archive.org/web/20230807025326/https://jewellove.skyrock.com/3325322270-Ton-poulain.html)
