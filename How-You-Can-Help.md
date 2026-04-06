@@ -1,6 +1,6 @@
 * **Resource Hunting:**
 
-    * If you have an old computer you may have played BeSa on, check your cache\! This can help us find old files from the original site that would otherwise have been lost. The easiest way to do this is probably to download and run the [Flashpoint Cache Exporter Tool](https://flashpointarchive.org/datahub/Recovering_Files_from_Browser_Cache#Flashpoint_Cache_Exporter) (Keep the old computer offline and use an external device such as a USB drive to move the downloaded tool onto the old computer to avoid overwriting the cache with newer files). Please ask in the discord for help if you need it, and we will do our best to help\!
+    * If you have an old computer you may have played BeSa on, check your cache\! This can help us find old files from the original site that would otherwise have been lost. The easiest way to do this is probably to download and run the [Flashpoint Cache Exporter Tool](https://flashpointarchive.org/datahub/Recovering_Files_from_Browser_Cache#Flashpoint_Cache_Exporter) (Keep the old computer offline and use an external device such as a USB drive to move the downloaded tool onto the old computer to avoid overwriting the cache with newer files). Please ask in the archival channels on the discord for help if you need it, and we will do our best to help\!
 
     * Similar to checking your cache, if you played any of the Bella Sara apps and still have access to them, please let us know in the discord\! Most of these have been completely lost since they were removed from the app store.
 
@@ -17,3 +17,5 @@
 * **Art:** Recreating assets (visuals or sounds) from old videos and screenshots that have been found (e.g. recreating stable sprites \- [Bella Sara Stable Sprites](https://drive.google.com/drive/folders/1NsMLjwWPHCCGzA_ri2bEduBN2X7ItW1D?usp=sharing) or other elements from games)
 
 * **Translations:** Provide translations for the different games so we can hopefully get some of the games working in multiple languages (info for this can be found here \- [Bella Sara Neocities Localization Template](https://docs.google.com/document/d/1fF4TvoRJO6WWmuPYjwEzng6Fsna40w8hewiS_vKdh5k/edit?tab=t.lhdd9ny9hj81))
+
+* **Find and Report Bugs:** If you find a bug or run into issues on any of the games on the site, please tell us about it! Sometimes we miss things or an issue only happens on certain devices or browsers, and knowing an issue exists and noting down any info we can is the first step to fixing it! Information such as what the issue was, what the expected behaviour would be, how to reproduce the issue, what type of device and browser it was happening on, and including any screenshots or videos you have can help us a lot in figuring out exactly what went wrong so it can be fixed.
