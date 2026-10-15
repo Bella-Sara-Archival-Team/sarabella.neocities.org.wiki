@@ -313,7 +313,7 @@ Also note that capitilisation on file/folder names does not appear to have been 
 
 | |
 
-| |--Quests
+| |--Quests (there are a lot of these missing for the different card series that had adventures, but so far we don't know the file names)
 
 | | |--collectibles.xml (fr): A set of adventures based on collecting a certain number of an item for an npc
 
